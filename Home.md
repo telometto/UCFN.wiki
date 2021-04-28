@@ -8,3 +8,6 @@
 ## 1.2 zsh
  - 1.2.1 zsh theme
  - 1.2.2 Plugins
+
+## 2. Misc
+ - 2.1 Enable fn-buttons on layered keyboards
